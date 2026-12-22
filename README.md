@@ -2,7 +2,7 @@
 
 Know when a website or server goes down, before the customers do. One small Rust program with a web dashboard, sign-in, alerts and a public status page.
 
-![The uptime page](docs/uptime.jpg)
+![The uptime page](/docs/uptime.jpg)
 
 ## What it does
 

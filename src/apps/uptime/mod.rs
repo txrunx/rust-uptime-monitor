@@ -14,7 +14,7 @@ use crate::db::{require, Reader, Writer};
 use crate::error::{AppError, Result};
 use crate::jobs::{Claim, Jobs};
 use crate::clock::duration;
-use crate::web::check_url;
+use crate::input::check_url;
 use crate::{alerts, now_ms, App};
 use std::sync::Arc;
 use axum::extract::{Path, Query, State};
